@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="whoami.go: Name Shizuka, Age 23, Hobbies Research, Coding, Coffee">
+  <style>
+    text{white-space:pre;font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;fill:#f5f7fb}
+    .t{font-size:13px;fill:#8b94a8}.c{fill:#8b94a8}.k{fill:#8b7bff}.s{fill:#2dd4bf}.n{fill:#f0b35a}.f{fill:#c7cede}
+    .cur{fill:#8b7bff;animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+  </style>
+  <rect x=".5" y=".5" width="879" height="299" rx="12" fill="#0c0e13" stroke="#1e232e"/>
+  <path d="M12 .5h856a11.5 11.5 0 0 1 11.5 11.5v28H.5V12A11.5 11.5 0 0 1 12 .5z" fill="#161a22"/>
+  <line x1="0" y1="40.5" x2="880" y2="40.5" stroke="#1e232e"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+  <text class="t" x="440" y="25" text-anchor="middle">shizuka@lab — whoami.go — read-only</text>
+  <g>
+    <text xml:space="preserve" x="28" y="78"><tspan class="c">// whoami.go</tspan></text>
+    <text xml:space="preserve" x="28" y="104"><tspan class="k">package</tspan> main</text>
+    <text xml:space="preserve" x="28" y="156"><tspan class="k">var</tspan> me = <tspan class="f">Developer</tspan>{</text>
+    <text xml:space="preserve" x="28" y="182">    Name:    <tspan class="s">"Shizuka"</tspan>,</text>
+    <text xml:space="preserve" x="28" y="208">    Age:     <tspan class="n">23</tspan>,</text>
+    <text xml:space="preserve" x="28" y="234">    Hobbies: []<tspan class="k">string</tspan>{<tspan class="s">"Research"</tspan>, <tspan class="s">"Coding"</tspan>, <tspan class="s">"Coffee"</tspan>},</text>
+    <text xml:space="preserve" x="28" y="260">}</text>
+  </g>
+  <rect class="cur" x="46" y="247" width="9" height="18"/>
+<path id="snowcap" d="M10 4 Q40 -3 90 3 T200 2 T330 4 T470 1 T610 4 T750 2 T870 4 Q878 6 872 9 Q850 14 828 8 Q800 15 770 8 Q730 14 690 8 Q650 13 610 8 Q570 15 530 8 Q480 13 430 8 Q380 15 330 8 Q280 13 230 8 Q180 15 130 8 Q90 13 55 8 Q30 13 8 9 Q2 6 10 4Z" fill="#f2f8ff"/>
+<g opacity=".55"><g><circle r="0.8" fill="#f2f9ff" opacity="0.49"/><animateTransform attributeName="transform" type="translate" values="143,30;149,170;154,310" dur="16.2s" begin="-14.7s" repeatCount="indefinite"/></g>
+<g><circle r="1.2" fill="#f2f9ff" opacity="0.71"/><animateTransform attributeName="transform" type="translate" values="548,30;533,170;519,310" dur="14.2s" begin="-4.0s" repeatCount="indefinite"/></g>
+<g><circle r="0.9" fill="#f2f9ff" opacity="0.55"/><animateTransform attributeName="transform" type="translate" values="814,30;827,170;839,310" dur="15.1s" begin="-14.6s" repeatCount="indefinite"/></g>
+<g><g stroke="#eaf6ff" stroke-width="1.1" stroke-linecap="round" opacity="0.91"><path d="M0 -4.636058042982759V4.636058042982759M-4.0 -2.3L4.0 2.3M-4.0 2.3L4.0 -2.3"/></g><animateTransform attributeName="transform" type="translate" values="111,30;111,170;110,310" dur="16.1s" begin="-0.9s" repeatCount="indefinite"/></g>
+<g><circle r="1.5" fill="#f2f9ff" opacity="0.56"/><animateTransform attributeName="transform" type="translate" values="796,30;782,170;769,310" dur="16.4s" begin="-12.9s" repeatCount="indefinite"/></g>
+<g><circle r="1.8" fill="#f2f9ff" opacity="0.65"/><animateTransform attributeName="transform" type="translate" values="356,30;343,170;331,310" dur="15.3s" begin="-3.3s" repeatCount="indefinite"/></g>
+<g><circle r="0.9" fill="#f2f9ff" opacity="0.47"/><animateTransform attributeName="transform" type="translate" values="338,30;347,170;356,310" dur="12.1s" begin="-10.9s" repeatCount="indefinite"/></g>
+<g><circle r="1.7" fill="#f2f9ff" opacity="0.75"/><animateTransform attributeName="transform" type="translate" values="495,30;508,170;522,310" dur="8.0s" begin="-0.9s" repeatCount="indefinite"/></g>
+<g><circle r="1.2" fill="#f2f9ff" opacity="0.78"/><animateTransform attributeName="transform" type="translate" values="552,30;555,170;558,310" dur="13.5s" begin="-5.7s" repeatCount="indefinite"/></g>
+<g><circle r="1.3" fill="#f2f9ff" opacity="0.57"/><animateTransform attributeName="transform" type="translate" values="393,30;398,170;403,310" dur="8.7s" begin="-4.2s" repeatCount="indefinite"/></g>
+<g><g stroke="#eaf6ff" stroke-width="1.1" stroke-linecap="round" opacity="0.50"><path d="M0 -4.166327687193709V4.166327687193709M-3.6 -2.1L3.6 2.1M-3.6 2.1L3.6 -2.1"/></g><animateTransform attributeName="transform" type="translate" values="672,30;659,170;646,310" dur="12.0s" begin="-5.7s" repeatCount="indefinite"/></g>
+<g><circle r="0.9" fill="#f2f9ff" opacity="0.77"/><animateTransform attributeName="transform" type="translate" values="379,30;379,170;380,310" dur="14.6s" begin="-0.6s" repeatCount="indefinite"/></g>
+<g><g stroke="#eaf6ff" stroke-width="1.1" stroke-linecap="round" opacity="0.70"><path d="M0 -4.032423047598678V4.032423047598678M-3.5 -2.0L3.5 2.0M-3.5 2.0L3.5 -2.0"/></g><animateTransform attributeName="transform" type="translate" values="72,30;73,170;73,310" dur="15.3s" begin="-0.8s" repeatCount="indefinite"/></g>
+<g><circle r="1.0" fill="#f2f9ff" opacity="0.86"/><animateTransform attributeName="transform" type="translate" values="837,30;857,170;876,310" dur="19.3s" begin="-14.1s" repeatCount="indefinite"/></g>
+<g><circle r="2.0" fill="#f2f9ff" opacity="0.53"/><animateTransform attributeName="transform" type="translate" values="170,30;189,170;207,310" dur="11.5s" begin="-10.5s" repeatCount="indefinite"/></g>
+<g><circle r="0.9" fill="#f2f9ff" opacity="0.90"/><animateTransform attributeName="transform" type="translate" values="819,30;829,170;839,310" dur="13.6s" begin="-2.2s" repeatCount="indefinite"/></g>
+<g><g stroke="#eaf6ff" stroke-width="1.1" stroke-linecap="round" opacity="0.55"><path d="M0 -4.269004764813484V4.269004764813484M-3.7 -2.1L3.7 2.1M-3.7 2.1L3.7 -2.1"/></g><animateTransform attributeName="transform" type="translate" values="242,30;242,170;242,310" dur="8.8s" begin="-8.1s" repeatCount="indefinite"/></g>
+<g><circle r="1.2" fill="#f2f9ff" opacity="0.92"/><animateTransform attributeName="transform" type="translate" values="445,30;433,170;420,310" dur="9.1s" begin="-1.5s" repeatCount="indefinite"/></g>
+<g><circle r="1.9" fill="#f2f9ff" opacity="0.72"/><animateTransform attributeName="transform" type="translate" values="598,30;610,170;621,310" dur="8.8s" begin="-1.0s" repeatCount="indefinite"/></g>
+<g><circle r="1.8" fill="#f2f9ff" opacity="0.50"/><animateTransform attributeName="transform" type="translate" values="317,30;320,170;323,310" dur="12.5s" begin="-11.1s" repeatCount="indefinite"/></g>
+<g><circle r="1.3" fill="#f2f9ff" opacity="0.74"/><animateTransform attributeName="transform" type="translate" values="554,30;545,170;535,310" dur="17.3s" begin="-17.1s" repeatCount="indefinite"/></g>
+<g><circle r="1.7" fill="#f2f9ff" opacity="0.47"/><animateTransform attributeName="transform" type="translate" values="317,30;304,170;291,310" dur="11.9s" begin="-8.9s" repeatCount="indefinite"/></g>
+<g><circle r="1.6" fill="#f2f9ff" opacity="0.61"/><animateTransform attributeName="transform" type="translate" values="223,30;227,170;230,310" dur="17.9s" begin="-11.9s" repeatCount="indefinite"/></g>
+<g><circle r="0.8" fill="#f2f9ff" opacity="0.71"/><animateTransform attributeName="transform" type="translate" values="2,30;6,170;11,310" dur="11.2s" begin="-4.9s" repeatCount="indefinite"/></g>
+<g><circle r="1.0" fill="#f2f9ff" opacity="0.45"/><animateTransform attributeName="transform" type="translate" values="788,30;794,170;800,310" dur="11.9s" begin="-0.3s" repeatCount="indefinite"/></g>
+<g><circle r="0.9" fill="#f2f9ff" opacity="0.74"/><animateTransform attributeName="transform" type="translate" values="312,30;301,170;290,310" dur="13.5s" begin="-7.9s" repeatCount="indefinite"/></g></g>
+</svg>

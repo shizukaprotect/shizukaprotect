@@ -1,0 +1,90 @@
+<div align="center">
+
+<img src="assets/winter-banner.svg" width="100%" alt="SHIZUKA — Cybersecurity · Web Developer · AI Developer">
+
+<p><a href="#projects"><img src="assets/buttons/projects.svg" height="28" alt="Projects"></a><a href="#about"><img src="assets/buttons/about.svg" height="28" alt="About"></a><a href="#tech-stack"><img src="assets/buttons/stack.svg" height="28" alt="Tech stack"></a><a href="#stats"><img src="assets/buttons/stats.svg" height="28" alt="Stats"></a></p>
+
+<img src="https://api.visitorbadge.io/api/visitors?path=shizukaprotect&label=PROFILE%20VIEWS&labelColor=%230d1730&countColor=%234a7bd1&style=flat-square&labelStyle=upper" alt="Profile views">
+
+</div>
+
+<img src="assets/snow-divider.svg" width="100%" alt="">
+
+## Projects
+
+<a href="https://github.com/shizukaprotect/hushhound"><img src="assets/cards/hushhound.svg" width="100%" alt="hushhound: finds leaked keys and passwords in code and git. 254 rules and a classifier, 2.1 times what gitleaks finds, live-key checks."></a>
+
+Finds API keys, tokens, private keys and passwords in your files, in every commit of your git history, and in the commit you are about to make. 254 rules plus a built-in classifier: on repositories it never saw in Samsung's CredData benchmark, it finds **2.1× as many credentials as gitleaks** at the same precision. Decodes base64, opens archives and Docker images, and can ask 21 providers whether a key still works. One Go binary, no dependencies.
+
+<sub>Go · Machine learning · GitHub Actions · Docker</sub>
+
+<p><a href="https://github.com/shizukaprotect/hushhound#install"><img src="assets/buttons/install.svg" height="28" alt="Install hushhound"></a><a href="https://shizukaprotect.github.io/hushhound/"><img src="assets/buttons/website.svg" height="28" alt="hushhound website"></a><a href="https://github.com/shizukaprotect/hushhound#benchmark"><img src="assets/buttons/benchmark.svg" height="28" alt="hushhound benchmark"></a><a href="https://github.com/marketplace/actions/hushhound-git-secret-scanner"><img src="assets/buttons/action.svg" height="28" alt="hushhound on GitHub Marketplace"></a></p>
+
+<br>
+
+<a href="https://github.com/shizukaprotect/frostkey"><img src="assets/cards/frostkey.svg" width="100%" alt="FrostKey: a crypto toolkit that runs on your own device."></a>
+
+Password strength with an optional k-anonymity breach check, password and passphrase generators, hashing, **AES-256-GCM** encryption of text and files up to 4 GB with an **Argon2id** key, files in the **age** format, and a JWT auditor that verifies signatures. Works offline and installs as an app. In English and Turkish, tested in Chromium, Firefox and WebKit.
+
+<sub>TypeScript · Web Crypto API · PWA · HTML · CSS · GitHub Pages</sub>
+
+<p><a href="https://shizukaprotect.github.io/frostkey/"><img src="assets/buttons/live-demo.svg" height="28" alt="FrostKey live demo"></a><a href="https://github.com/shizukaprotect/frostkey#security-model"><img src="assets/buttons/security.svg" height="28" alt="FrostKey security model"></a><a href="https://github.com/shizukaprotect/frostkey"><img src="assets/buttons/source.svg" height="28" alt="FrostKey source code"></a></p>
+
+<br>
+
+<a href="https://github.com/shizukaprotect/shizukalab"><img src="assets/cards/shizukalab.svg" width="100%" alt="ShizukaProtect: compile, inspect and protect your own Lua code."></a>
+
+A Lua toolkit with a C++17 engine: compile, run, disassemble and decompile **Lua 5.1 / 5.3 / 5.4**, inspect bytecode in an IDA-style view, and protect your own scripts with an **AES-256-GCM .lhc capsule**. Works offline on Linux, macOS, Windows and Android.
+
+<sub>C++17 · Lua · JavaScript · Node.js · Android · Cryptography</sub>
+
+<p><a href="https://github.com/shizukaprotect/shizukalab/releases/latest"><img src="assets/buttons/download.svg" height="28" alt="Download the ShizukaProtect CLI"></a><a href="https://github.com/shizukaprotect/shizukalab/blob/main/CHANGELOG.md"><img src="assets/buttons/changelog.svg" height="28" alt="ShizukaProtect changelog"></a><a href="https://github.com/shizukaprotect/shizukalab"><img src="assets/buttons/source.svg" height="28" alt="ShizukaProtect source code"></a></p>
+
+<img src="assets/snow-divider.svg" width="100%" alt="">
+
+## About
+
+<img src="assets/whoami.svg" width="100%" alt="whoami.go — Name: Shizuka, Age: 23, Hobbies: Research, Coding, Coffee">
+
+<img src="assets/snow-divider.svg" width="100%" alt="">
+
+## Tech stack
+
+<sub>Only what my public repositories actually use.</sub>
+
+**Systems & Security**
+
+<p><img src="https://img.shields.io/badge/Go-0d1730?style=for-the-badge&logo=go&logoColor=9fd8ff" alt="Go"> <img src="https://img.shields.io/badge/C++-0d1730?style=for-the-badge&logo=cplusplus&logoColor=9fd8ff" alt="C++"> <img src="https://img.shields.io/badge/C-0d1730?style=for-the-badge&logo=c&logoColor=9fd8ff" alt="C"> <img src="https://img.shields.io/badge/Lua-0d1730?style=for-the-badge&logo=lua&logoColor=9fd8ff" alt="Lua"> <img src="https://img.shields.io/badge/Linux-0d1730?style=for-the-badge&logo=linux&logoColor=9fd8ff" alt="Linux"> <img src="https://img.shields.io/badge/Bash-0d1730?style=for-the-badge&logo=gnubash&logoColor=9fd8ff" alt="Bash"></p>
+
+**Web & Mobile**
+
+<p><img src="https://img.shields.io/badge/TypeScript-0d1730?style=for-the-badge&logo=typescript&logoColor=9fd8ff" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-0d1730?style=for-the-badge&logo=javascript&logoColor=9fd8ff" alt="JavaScript"> <img src="https://img.shields.io/badge/Node.js-0d1730?style=for-the-badge&logo=nodedotjs&logoColor=9fd8ff" alt="Node.js"> <img src="https://img.shields.io/badge/HTML5-0d1730?style=for-the-badge&logo=html5&logoColor=9fd8ff" alt="HTML5"> <img src="https://img.shields.io/badge/CSS-0d1730?style=for-the-badge&logo=css&logoColor=9fd8ff" alt="CSS"> <img src="https://img.shields.io/badge/Java-0d1730?style=for-the-badge&logo=openjdk&logoColor=9fd8ff" alt="Java"> <img src="https://img.shields.io/badge/Android-0d1730?style=for-the-badge&logo=android&logoColor=9fd8ff" alt="Android"></p>
+
+**Tooling**
+
+<p><img src="https://img.shields.io/badge/Docker-0d1730?style=for-the-badge&logo=docker&logoColor=9fd8ff" alt="Docker"> <img src="https://img.shields.io/badge/CMake-0d1730?style=for-the-badge&logo=cmake&logoColor=9fd8ff" alt="CMake"> <img src="https://img.shields.io/badge/Gradle-0d1730?style=for-the-badge&logo=gradle&logoColor=9fd8ff" alt="Gradle"> <img src="https://img.shields.io/badge/Git-0d1730?style=for-the-badge&logo=git&logoColor=9fd8ff" alt="Git"> <img src="https://img.shields.io/badge/GitHub_Actions-0d1730?style=for-the-badge&logo=githubactions&logoColor=9fd8ff" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Android_Studio-0d1730?style=for-the-badge&logo=androidstudio&logoColor=9fd8ff" alt="Android Studio"></p>
+
+<img src="assets/snow-divider.svg" width="100%" alt="">
+
+## Stats
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shizukaprotect&show_icons=true&hide_border=true&bg_color=0d1324&title_color=9fd8ff&icon_color=8b7bff&text_color=eaf4ff&disable_animations=true" alt="Stats">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shizukaprotect&layout=compact&hide_border=true&bg_color=0d1324&title_color=9fd8ff&text_color=eaf4ff&card_width=495&disable_animations=true" alt="Top languages">
+
+<br>
+
+<img width="98%" src="https://streak-stats.demolab.com?user=shizukaprotect&hide_border=true&background=0D1324&ring=9FD8FF&fire=EAF4FF&currStreakLabel=9FD8FF&sideLabels=EAF4FF&currStreakNum=EAF4FF&sideNums=EAF4FF&dates=8B94A8&card_width=990&disable_animations=true" alt="Streak">
+
+</div>
+
+<img src="assets/snow-divider.svg" width="100%" alt="">
+
+<div align="center">
+
+<p><a href="https://github.com/shizukaprotect?tab=repositories"><img src="assets/buttons/repositories.svg" height="28" alt="All repositories"></a></p>
+
+<sub>Buttons and cards are free to reuse under the <a href="LICENSE">MIT License</a>. Icons: <a href="https://lucide.dev">Lucide</a> (ISC); hushhound's dog: <a href="https://game-icons.net/1x1/delapouite/sniffing-dog.html">Sniffing dog</a> by Delapouite (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, recolored). Details in <a href="NOTICE">NOTICE</a>.</sub>
+
+</div>
