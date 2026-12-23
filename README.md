@@ -42,9 +42,9 @@ A Lua toolkit with a C++17 engine: compile, run, disassemble and decompile **Lua
 
 <img src="assets/snow-divider.svg" width="100%" alt="">
 
-## Open source
+## Contributions
 
-What I do in other people's projects:
+My contributions to open source projects:
 
 - **[Quire](https://github.com/thegetty/quire)**, Getty's publishing tool: [found why](https://github.com/thegetty/quire/issues/1436) `quire pdf` can run out of memory when page PDFs are on, and proposed a fix. On a 180-page test PDF it cut the output from 308 MB to 8 MB and peak memory from 434 MB to 142 MB.
 - **[Quire](https://github.com/thegetty/quire/discussions/1432)**: helped a user get their 409-page book to print to PDF again (accepted answer).
