@@ -42,9 +42,29 @@ A Lua toolkit with a C++17 engine: compile, run, disassemble and decompile **Lua
 
 <img src="assets/snow-divider.svg" width="100%" alt="">
 
+## Open source
+
+What I do in other people's projects:
+
+- **[Quire](https://github.com/thegetty/quire)**, Getty's publishing tool: [found why](https://github.com/thegetty/quire/issues/1436) `quire pdf` can run out of memory when page PDFs are on, and proposed a fix. On a 180-page test PDF it cut the output from 308 MB to 8 MB and peak memory from 434 MB to 142 MB.
+- **[Quire](https://github.com/thegetty/quire/discussions/1432)**: helped a user get their 409-page book to print to PDF again (accepted answer).
+- **[WatermelonDS](https://github.com/SapphireRhodonite/WatermelonDS/discussions/356)**, a Nintendo DS emulator for Android: found from the source how to get back to the game launcher after quitting (accepted answer).
+
+<img src="assets/snow-divider.svg" width="100%" alt="">
+
 ## About
 
-<img src="assets/whoami.svg" width="100%" alt="whoami.go — Name: Shizuka, Age: 23, Hobbies: Research, Coding, Coffee">
+I build security tools that do their work on your own machine: no account, and your files are not uploaded to a server of mine. Right now I am getting **hushhound** ready for 1.0.
+
+<img src="assets/whoami.svg" width="100%" alt="whoami.go: Name Shizuka, Age 23, Focus Security tools that run on your own machine, Now hushhound 1.0, Ask me about Secret scanning, Web crypto, Lua, Hobbies Research, Coding, Coffee">
+
+**Talk to me about**
+
+- finding leaked keys and passwords in code and git history
+- cryptography in the browser
+- Lua bytecode
+
+Questions and ideas are welcome in [hushhound's discussions](https://github.com/shizukaprotect/hushhound/discussions). For bugs, open an issue in the project's repository. If you found a security problem, please report it privately: [hushhound](https://github.com/shizukaprotect/hushhound/security/policy), [FrostKey](https://github.com/shizukaprotect/frostkey/security/policy), [ShizukaProtect](https://github.com/shizukaprotect/shizukalab/security/policy).
 
 <img src="assets/snow-divider.svg" width="100%" alt="">
 
