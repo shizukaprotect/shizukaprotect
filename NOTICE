@@ -1,6 +1,6 @@
 The files in this repository are under the MIT License (see LICENSE), except:
 
-assets/icons/*.svg, other than sniffing-dog.svg, and the same shapes inside assets/buttons and
+assets/icons/*.svg, other than sniffing-dog.svg and frostkey.svg (FrostKey's own logo), and the same shapes inside assets/buttons and
 assets/cards: Lucide (https://lucide.dev), ISC License, some icons MIT. See assets/icons/LICENSE.
 
 assets/icons/sniffing-dog.svg, and the same shape inside assets/cards/hushhound.svg:

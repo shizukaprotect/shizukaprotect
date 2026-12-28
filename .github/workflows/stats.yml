@@ -1,0 +1,37 @@
+# Draws the stats card and keeps it on the branch "stats", so that main gets no automatic commits.
+name: stats
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  push:
+    branches: [main]
+    paths: [scripts/build-stats.py, .github/workflows/stats.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: stats
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Draw the card
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/build-stats.py "$GITHUB_REPOSITORY_OWNER" /tmp/stats.svg
+      - name: Keep it on the stats branch
+        run: |
+          if git fetch -q --depth 1 origin stats && git show FETCH_HEAD:stats.svg | cmp -s - /tmp/stats.svg; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git config user.name "SHIZUKA"
+          git config user.email "361951873+shizukaprotect@users.noreply.github.com"
+          git checkout -q --orphan stats-new
+          git rm -rfq .
+          cp /tmp/stats.svg stats.svg
+          git add stats.svg
+          git commit -qm "Update the stats card"
+          git push -qf origin HEAD:refs/heads/stats
