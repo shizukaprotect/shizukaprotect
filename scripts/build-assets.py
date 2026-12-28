@@ -139,12 +139,28 @@ def dog(x, y, size):
     return f'<g transform="translate({x - 9} {y - 9}) scale({(size + 18) / 512:.4f})" fill="url(#d)"><path d="{d}"/></g>'
 
 
+def logo(x, y, size):
+    """FrostKey's own logo, without its background."""
+    svg = (ROOT / "icons" / "frostkey.svg").read_text()
+    defs = re.search(r"<clipPath.*?</clipPath>", svg, re.S).group(0) + re.search(r'<linearGradient id="hub".*?</linearGradient>', svg, re.S).group(0)
+    mark = re.search(r'<g transform="translate\(256 256\).*</g>(?=</svg>)', svg, re.S).group(0)
+    # Clip path and gradient names must not clash with those of the scenery.
+    body = (f"<defs>{defs}</defs>" + mark).replace('id="r"', 'id="fr"').replace("url(#r)", "url(#fr)")
+    return f'<g transform="translate({x - 19} {y - 19}) scale({(size + 38) / 512:.4f})">{body}</g>'
+
+
 card("hushhound", "hushhound", "Finds leaked keys and passwords in code and git", VIOLET,
      ["254 rules + ML", "2.1× gitleaks", "Live-key checks"], dog)
 card("frostkey", "FrostKey", "A crypto toolkit that runs on your own device", ICE,
-     ["Argon2id", "AES-256-GCM", "age files", "JWT"], lucide("snowflake"))
+     ["Argon2id", "AES-256-GCM", "age files", "JWT"], logo)
 card("shizukalab", "ShizukaProtect", "Compile, inspect and protect your own Lua code", "#58d6c0",
      ["Lua 5.1 / 5.3 / 5.4", "C++17 engine", "Android"], lucide("code-xml"))
+card("sentineld", "sentineld", "Spots web attacks in logs, requests and code", "#ff9ab0",
+     ["15 agents", "No dependencies", "Live demo"], lucide("radar"))
+card("mediashizu", "MediaShizu", "Downloads video and audio on your own device", "#ffd08a",
+     ["Android", "Windows", "macOS", "Linux"], lucide("clapperboard"))
+card("fotoshizu", "FotoShizu", "Delete or keep, the moment a photo arrives", "#8fe3a8",
+     ["Android 11+", "No internet access", "Undo"], lucide("images"))
 
 for args in [
     ("projects", "layers", "Projects"), ("about", "user", "About"), ("stack", "terminal", "Tech stack"), ("stats", "chart-column", "Stats"),

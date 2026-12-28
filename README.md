@@ -40,6 +40,36 @@ A Lua toolkit with a C++17 engine: compile, run, disassemble and decompile **Lua
 
 <p><a href="https://github.com/shizukaprotect/shizukalab/releases/latest"><img src="assets/buttons/download.svg" height="28" alt="Download the ShizukaProtect CLI"></a><a href="https://github.com/shizukaprotect/shizukalab/blob/main/CHANGELOG.md"><img src="assets/buttons/changelog.svg" height="28" alt="ShizukaProtect changelog"></a><a href="https://github.com/shizukaprotect/shizukalab"><img src="assets/buttons/source.svg" height="28" alt="ShizukaProtect source code"></a></p>
 
+<br>
+
+<a href="https://github.com/shizukaprotect/sentineld"><img src="assets/cards/sentineld.svg" width="100%" alt="sentineld: spots web attacks in logs, requests and code."></a>
+
+Notices the footprints that scanners, bots and attack tools leave in access logs, HTTP requests and source code: SQL injection, XSS, path traversal, Log4Shell and more. **Passive by default**: it only watches, unless you ask it to do more. Pure Python with no dependencies, and the live demo runs in your browser.
+
+<sub>Python · Web security · Log analysis</sub>
+
+<p><a href="https://shizukaprotect.github.io/sentineld/"><img src="assets/buttons/live-demo.svg" height="28" alt="sentineld live demo"></a><a href="https://github.com/shizukaprotect/sentineld#measured"><img src="assets/buttons/benchmark.svg" height="28" alt="sentineld measurements"></a><a href="https://github.com/shizukaprotect/sentineld"><img src="assets/buttons/source.svg" height="28" alt="sentineld source code"></a></p>
+
+<br>
+
+<a href="https://github.com/shizukaprotect/mediashizu"><img src="assets/cards/mediashizu.svg" width="100%" alt="MediaShizu: downloads video and audio on your own device."></a>
+
+Paste a link, or share it from another Android app, and the file goes **straight from the site to your device**, with no server in between. Has a player and a small studio for conversions. No ads and no account. Built on yt-dlp and FFmpeg, in English and Turkish.
+
+<sub>Python · Java · Android · JavaScript</sub>
+
+<p><a href="https://github.com/shizukaprotect/mediashizu/releases/latest"><img src="assets/buttons/download.svg" height="28" alt="Download MediaShizu"></a><a href="https://github.com/shizukaprotect/mediashizu"><img src="assets/buttons/source.svg" height="28" alt="MediaShizu source code"></a></p>
+
+<br>
+
+<a href="https://github.com/shizukaprotect/fotoshizu"><img src="assets/cards/fotoshizu.svg" width="100%" alt="FotoShizu: delete or keep, the moment a photo arrives."></a>
+
+An Android app that opens a small island when a new photo lands in your gallery: **Delete** or **Keep**. Works with any camera. Deleted photos go to the Android trash and can be restored for 30 days. It has **no internet permission**, no ads and no tracking.
+
+<sub>Java · Android</sub>
+
+<p><a href="https://github.com/shizukaprotect/fotoshizu/releases/latest"><img src="assets/buttons/download.svg" height="28" alt="Download FotoShizu"></a><a href="https://github.com/shizukaprotect/fotoshizu"><img src="assets/buttons/source.svg" height="28" alt="FotoShizu source code"></a></p>
+
 <img src="assets/snow-divider.svg" width="100%" alt="">
 
 ## Contributions
@@ -64,7 +94,7 @@ I build security tools that do their work on your own machine: no account, and y
 - cryptography in the browser
 - Lua bytecode
 
-Questions and ideas are welcome in [hushhound's discussions](https://github.com/shizukaprotect/hushhound/discussions). For bugs, open an issue in the project's repository. If you found a security problem, please report it privately: [hushhound](https://github.com/shizukaprotect/hushhound/security/policy), [FrostKey](https://github.com/shizukaprotect/frostkey/security/policy), [ShizukaProtect](https://github.com/shizukaprotect/shizukalab/security/policy).
+Questions and ideas are welcome in [hushhound's discussions](https://github.com/shizukaprotect/hushhound/discussions). For bugs, open an issue in the project's repository. If you found a security problem, please report it privately: [hushhound](https://github.com/shizukaprotect/hushhound/security/policy), [FrostKey](https://github.com/shizukaprotect/frostkey/security/policy), [ShizukaProtect](https://github.com/shizukaprotect/shizukalab/security/policy), [sentineld](https://github.com/shizukaprotect/sentineld/security/policy), [MediaShizu](https://github.com/shizukaprotect/mediashizu/security/policy), [FotoShizu](https://github.com/shizukaprotect/fotoshizu/security/policy).
 
 <img src="assets/snow-divider.svg" width="100%" alt="">
 
@@ -74,7 +104,7 @@ Questions and ideas are welcome in [hushhound's discussions](https://github.com/
 
 **Systems & Security**
 
-<p><img src="https://img.shields.io/badge/Go-0d1730?style=for-the-badge&logo=go&logoColor=9fd8ff" alt="Go"> <img src="https://img.shields.io/badge/C++-0d1730?style=for-the-badge&logo=cplusplus&logoColor=9fd8ff" alt="C++"> <img src="https://img.shields.io/badge/C-0d1730?style=for-the-badge&logo=c&logoColor=9fd8ff" alt="C"> <img src="https://img.shields.io/badge/Lua-0d1730?style=for-the-badge&logo=lua&logoColor=9fd8ff" alt="Lua"> <img src="https://img.shields.io/badge/Linux-0d1730?style=for-the-badge&logo=linux&logoColor=9fd8ff" alt="Linux"> <img src="https://img.shields.io/badge/Bash-0d1730?style=for-the-badge&logo=gnubash&logoColor=9fd8ff" alt="Bash"></p>
+<p><img src="https://img.shields.io/badge/Go-0d1730?style=for-the-badge&logo=go&logoColor=9fd8ff" alt="Go"> <img src="https://img.shields.io/badge/Python-0d1730?style=for-the-badge&logo=python&logoColor=9fd8ff" alt="Python"> <img src="https://img.shields.io/badge/C++-0d1730?style=for-the-badge&logo=cplusplus&logoColor=9fd8ff" alt="C++"> <img src="https://img.shields.io/badge/C-0d1730?style=for-the-badge&logo=c&logoColor=9fd8ff" alt="C"> <img src="https://img.shields.io/badge/Lua-0d1730?style=for-the-badge&logo=lua&logoColor=9fd8ff" alt="Lua"> <img src="https://img.shields.io/badge/Linux-0d1730?style=for-the-badge&logo=linux&logoColor=9fd8ff" alt="Linux"> <img src="https://img.shields.io/badge/Bash-0d1730?style=for-the-badge&logo=gnubash&logoColor=9fd8ff" alt="Bash"></p>
 
 **Web & Mobile**
 
@@ -90,8 +120,7 @@ Questions and ideas are welcome in [hushhound's discussions](https://github.com/
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shizukaprotect&show_icons=true&hide_border=true&bg_color=0d1324&title_color=9fd8ff&icon_color=8b7bff&text_color=eaf4ff&disable_animations=true" alt="Stats">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shizukaprotect&layout=compact&hide_border=true&bg_color=0d1324&title_color=9fd8ff&text_color=eaf4ff&card_width=495&disable_animations=true" alt="Top languages">
+<img width="98%" src="https://raw.githubusercontent.com/shizukaprotect/shizukaprotect/stats/stats.svg" alt="Merged pull requests, releases, public repositories, stars and most used languages">
 
 <br>
 
