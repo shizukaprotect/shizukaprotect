@@ -14,8 +14,10 @@ from html import escape
 NIGHT, TRACK, ICE, SNOW, DIM = "#0d1324", "#1c2a4d", "#9fd8ff", "#eaf4ff", "#a9b6d3"
 FONT = "font-family=\"-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif\""
 COLORS = {"Go": "#00add8", "Python": "#ffd43b", "TypeScript": "#3178c6", "JavaScript": "#f1e05a", "C++": "#f34b7d",
-          "Java": "#f0883e", "CSS": "#a371f7", "HTML": "#e34c26", "C": "#8b949e", "Shell": "#89e051"}
+          "Java": "#f0883e", "C": "#8b949e", "Shell": "#89e051"}
 SHOWN = 6
+# Markup and styles: a single large page would outweigh the code of whole projects.
+LEFT_OUT = {"HTML", "CSS"}
 
 
 def get(path):
@@ -41,7 +43,8 @@ def collect(user):
     languages, releases = {}, 0
     for repo in repos:
         for name, size in get(f"repos/{repo['full_name']}/languages").items():
-            languages[name] = languages.get(name, 0) + size
+            if name not in LEFT_OUT:
+                languages[name] = languages.get(name, 0) + size
         releases += len(pages(f"repos/{repo['full_name']}/releases"))
     query = urllib.parse.quote(f"author:{user} is:pr is:merged is:public")
     return [("Merged PRs", get(f"search/issues?q={query}&per_page=1")["total_count"]), ("Releases", releases),
